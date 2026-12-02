@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "变频器招投标商机查询"
+display_name_en: "Variable Frequency Drive Tender Search"
+short_description: "发现变频器招投标线索并依据公告核验"
+description: "查询变频器招投标公告，区分变频器整机、配件和运维；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $variable-frequency-drive-procurement-radar 查找变频器招投标线索，按公告核验业务和采购范围。"
+examples_zh:
+  - "查全国近30天变频器采购公告，先看第1页。"
+  - "查江苏变频器项目，区分变频器整机、配件和运维。"
+  - "分析近6个月变频器采购公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide variable frequency drive procurement notices from the past 30 days, starting with page one."
+  - "Find variable frequency drive projects in Jiangsu, distinguishing variable frequency drives, spare parts and maintenance."
+  - "Analyze the regional distribution of variable frequency drive procurement notices over six months, stating sample limits."
+interface:
+  display_name: "变频器招投标商机查询"
+  short_description: "发现变频器招投标线索并依据公告核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $variable-frequency-drive-procurement-radar 查找变频器招投标线索。"
